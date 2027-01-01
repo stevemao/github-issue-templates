@@ -21,6 +21,8 @@ Find your issue/PR templates, and just grab and go.
 
 Templates here are either copied from or modified based on real projects on GitHub.
 
+- [Recurring CI check](recurring-ci-check/ISSUE_TEMPLATE.md) — record the decision to reproduce and the maintained implementation evaluated. [Source Markdown](https://github.com/loopdose/loopdose/blob/7befd791de47a91d5194cadca26a75d5657b9316/examples/ticket-classification/recurring-ci-check.md) · [Source license](https://github.com/loopdose/loopdose/blob/7befd791de47a91d5194cadca26a75d5657b9316/LICENSE) · [Organization-wide setup](https://github.com/loopdose/recurring-ci-issue-template#add-to-an-existing-github-repository).
+
 *See also [awesome-github-templates](https://github.com/devspace/awesome-github-templates) for more examples in real projects :tada:*
 
 # Contribution
